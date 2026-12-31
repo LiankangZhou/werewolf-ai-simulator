@@ -4,6 +4,10 @@ A multi-agent Werewolf (Mafia) game where all players are LLM agents. The resear
 
 Supports multiple model providers with **per-call cost accounting**: xAI Grok models via the native SDK (exact provider-reported billing), and Gemini/OpenAI/Anthropic/OpenRouter models via LiteLLM (clearly-labeled cost estimates).
 
+[![A game in the pixel-art village](demo/preview.gif)](demo/werewolf-demo.mp4)
+
+**[Watch the 83-second demo](demo/werewolf-demo.mp4)** (with sound): a real, unscripted game between Gemini, Claude and GPT players. Waiting time and some turns are cut.
+
 ## Requirements
 
 - Python 3.10+
